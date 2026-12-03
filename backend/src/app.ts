@@ -57,6 +57,10 @@ app.use(express.json({ limit: "100kb" }));
 app.use("/api/v1/event", eventRouter);
 app.use("/api/v1/chat", chatLimiter, chatRouter);
 
+app.get("/", (_req: Request, res: Response, _next: NextFunction) => {
+  res.end("HELLO :)");
+});
+
 app.use((req: Request, res: Response, next: NextFunction) => {
   return next(
     new AppError(`Can't find ${req.originalUrl} on this server!`, 404),

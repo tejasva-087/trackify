@@ -33,7 +33,7 @@ const CALENDAR_COLORS = [
 
 async function main() {
   const response = await ai.models.generateContent({
-    model: "gemini-3.5-flash",
+    model: "gemini-3.8-flash",
     contents:
       "This week I have gym three times, probably Monday Wednesday Friday mornings, and I also need to finish reading two chapters for my literature class sometime before the weekend. Oh and don't forget my dentist appointment on Thursday at 4.",
     config: {

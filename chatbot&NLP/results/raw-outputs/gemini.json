@@ -1,0 +1,1514 @@
+{
+  "meta": {
+    "backend": "gemini",
+    "fixedClock": "2026-10-12T08:00:00+05:30",
+    "runsPerInput": 3,
+    "dryRun": false,
+    "model": "gemini-3.5-flash",
+    "provider": "Google",
+    "config": {
+      "temperature": 0.2,
+      "topP": 0.95,
+      "responseMimeType": "application/json",
+      "responseSchema": {
+        "type": "OBJECT",
+        "properties": {
+          "message": {
+            "type": "STRING",
+            "description": "A summary or introductory message about the schedule."
+          },
+          "events": {
+            "type": "ARRAY",
+            "description": "An array of FullCalendar.js event objects.",
+            "items": {
+              "type": "OBJECT",
+              "properties": {
+                "title": {
+                  "type": "STRING"
+                },
+                "description": {
+                  "type": "STRING"
+                },
+                "start": {
+                  "type": "STRING",
+                  "description": "ISO 8601 start date/time in IST with +05:30 offset"
+                },
+                "end": {
+                  "type": "STRING",
+                  "description": "ISO 8601 end date/time in IST with +05:30 offset"
+                },
+                "allDay": {
+                  "type": "BOOLEAN"
+                },
+                "link": {
+                  "type": "STRING"
+                },
+                "color": {
+                  "type": "STRING",
+                  "enum": [
+                    "#0842a0",
+                    "#c2577a",
+                    "#d17b93",
+                    "#e0917e",
+                    "#d9603f",
+                    "#d98a3f",
+                    "#d9a13f",
+                    "#d9c05a",
+                    "#c9cf6a",
+                    "#b9cf6a",
+                    "#8fc46a",
+                    "#6bbf7a",
+                    "#5fb894",
+                    "#4fae94",
+                    "#5b9bd5",
+                    "#6b8fd5",
+                    "#7b87d5",
+                    "#8f87d5",
+                    "#b09fe0",
+                    "#a880d0",
+                    "#a855c9",
+                    "#9d7a6a",
+                    "#8f8f8f",
+                    "#b3ab8f"
+                  ],
+                  "description": "Hex color from the palette based on event context"
+                },
+                "daysOfWeek": {
+                  "type": "ARRAY",
+                  "items": {
+                    "type": "INTEGER"
+                  },
+                  "description": "Days of week for recurring events (0 = Sunday, 1 = Monday, etc.)"
+                },
+                "startRecur": {
+                  "type": "STRING"
+                },
+                "endRecur": {
+                  "type": "STRING"
+                },
+                "startTime": {
+                  "type": "STRING"
+                },
+                "endTime": {
+                  "type": "STRING"
+                }
+              },
+              "required": [
+                "title",
+                "start",
+                "end",
+                "allDay"
+              ]
+            }
+          }
+        },
+        "required": [
+          "message",
+          "events"
+        ]
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "E1",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Project meeting on October 14 from 3 PM to 4 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nProject meeting on October 14 from 3 PM to 4 PM."
+      },
+      "timestamp": "2026-12-01T04:05:53.037Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Here is your scheduled project meeting for October 14, 2026.\",\"events\":[{\"title\":\"Project Meeting\",\"start\":\"2026-10-14T15:00:00+05:30\",\"end\":\"2026-10-14T16:00:00+05:30\",\"allDay\":false,\"color\":\"#0842a0\",\"description\":\"Project meeting from 3 PM to 4 PM IST.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 103,
+          "candidatesTokenCount": 115,
+          "totalTokenCount": 712,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 103
+            }
+          ],
+          "thoughtsTokenCount": 494,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Here is your scheduled project meeting for October 14, 2026.",
+        "events": [
+          {
+            "title": "Project Meeting",
+            "start": "2026-10-14T15:00:00+05:30",
+            "end": "2026-10-14T16:00:00+05:30",
+            "allDay": false,
+            "color": "#0842a0",
+            "description": "Project meeting from 3 PM to 4 PM IST."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 32289
+    },
+    {
+      "id": "E1",
+      "category": "Explicit",
+      "run": 2,
+      "input": "Project meeting on October 14 from 3 PM to 4 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nProject meeting on October 14 from 3 PM to 4 PM."
+      },
+      "timestamp": "2026-12-01T04:06:26.830Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled your Project Meeting for October 14, 2026, from 3:00 PM to 4:00 PM IST.\",\"events\":[{\"title\":\"Project Meeting\",\"start\":\"2026-10-14T15:00:00+05:30\",\"end\":\"2026-10-14T16:00:00+05:30\",\"allDay\":false,\"color\":\"#0842a0\",\"description\":\"Project meeting scheduled from 3:00 PM to 4:00 PM IST.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 103,
+          "candidatesTokenCount": 138,
+          "totalTokenCount": 814,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 103
+            }
+          ],
+          "thoughtsTokenCount": 573,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled your Project Meeting for October 14, 2026, from 3:00 PM to 4:00 PM IST.",
+        "events": [
+          {
+            "title": "Project Meeting",
+            "start": "2026-10-14T15:00:00+05:30",
+            "end": "2026-10-14T16:00:00+05:30",
+            "allDay": false,
+            "color": "#0842a0",
+            "description": "Project meeting scheduled from 3:00 PM to 4:00 PM IST."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 30843
+    },
+    {
+      "id": "E1",
+      "category": "Explicit",
+      "run": 3,
+      "input": "Project meeting on October 14 from 3 PM to 4 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nProject meeting on October 14 from 3 PM to 4 PM."
+      },
+      "timestamp": "2026-12-01T04:06:59.176Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Here is your project meeting scheduled for October 14, 2026.\",\"events\":[{\"title\":\"Project Meeting\",\"start\":\"2026-10-14T15:00:00+05:30\",\"end\":\"2026-10-14T16:00:00+05:30\",\"allDay\":false,\"color\":\"#0842a0\",\"description\":\"Project meeting from 3:00 PM to 4:00 PM IST\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 103,
+          "candidatesTokenCount": 121,
+          "totalTokenCount": 891,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 103
+            }
+          ],
+          "thoughtsTokenCount": 667,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Here is your project meeting scheduled for October 14, 2026.",
+        "events": [
+          {
+            "title": "Project Meeting",
+            "start": "2026-10-14T15:00:00+05:30",
+            "end": "2026-10-14T16:00:00+05:30",
+            "allDay": false,
+            "color": "#0842a0",
+            "description": "Project meeting from 3:00 PM to 4:00 PM IST"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 33037
+    },
+    {
+      "id": "E2",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Dentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nDentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM."
+      },
+      "timestamp": "2026-12-01T04:07:33.717Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Your dentist appointment has been scheduled for October 16, 2026, from 4:30 PM to 5:30 PM IST.\",\"events\":[{\"title\":\"Dentist Appointment\",\"start\":\"2026-10-16T16:30:00+05:30\",\"end\":\"2026-10-16T17:30:00+05:30\",\"allDay\":false,\"color\":\"#c2577a\",\"description\":\"Dentist appointment.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 116,
+          "candidatesTokenCount": 124,
+          "totalTokenCount": 996,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 116
+            }
+          ],
+          "thoughtsTokenCount": 756,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Your dentist appointment has been scheduled for October 16, 2026, from 4:30 PM to 5:30 PM IST.",
+        "events": [
+          {
+            "title": "Dentist Appointment",
+            "start": "2026-10-16T16:30:00+05:30",
+            "end": "2026-10-16T17:30:00+05:30",
+            "allDay": false,
+            "color": "#c2577a",
+            "description": "Dentist appointment."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 22488
+    },
+    {
+      "id": "E2",
+      "category": "Explicit",
+      "run": 2,
+      "input": "Dentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nDentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM."
+      },
+      "timestamp": "2026-12-01T04:07:57.706Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have added your dentist appointment to your schedule for October 16, 2026, from 4:30 PM to 5:30 PM IST.\",\"events\":[{\"title\":\"Dentist Appointment\",\"start\":\"2026-10-16T16:30:00+05:30\",\"end\":\"2026-10-16T17:30:00+05:30\",\"allDay\":false,\"color\":\"#4fae94\",\"description\":\"Dentist appointment\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 116,
+          "candidatesTokenCount": 126,
+          "totalTokenCount": 957,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 116
+            }
+          ],
+          "thoughtsTokenCount": 715,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have added your dentist appointment to your schedule for October 16, 2026, from 4:30 PM to 5:30 PM IST.",
+        "events": [
+          {
+            "title": "Dentist Appointment",
+            "start": "2026-10-16T16:30:00+05:30",
+            "end": "2026-10-16T17:30:00+05:30",
+            "allDay": false,
+            "color": "#4fae94",
+            "description": "Dentist appointment"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 28377
+    },
+    {
+      "id": "E2",
+      "category": "Explicit",
+      "run": 3,
+      "input": "Dentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nDentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM."
+      },
+      "timestamp": "2026-12-01T04:08:27.586Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Your dentist appointment has been scheduled for October 16, 2026, from 4:30 PM to 5:30 PM IST.\",\"events\":[{\"title\":\"Dentist Appointment\",\"start\":\"2026-10-16T16:30:00+05:30\",\"end\":\"2026-10-16T17:30:00+05:30\",\"allDay\":false,\"color\":\"#c2577a\",\"description\":\"Routine dentist appointment.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 116,
+          "candidatesTokenCount": 124,
+          "totalTokenCount": 824,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 116
+            }
+          ],
+          "thoughtsTokenCount": 584,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Your dentist appointment has been scheduled for October 16, 2026, from 4:30 PM to 5:30 PM IST.",
+        "events": [
+          {
+            "title": "Dentist Appointment",
+            "start": "2026-10-16T16:30:00+05:30",
+            "end": "2026-10-16T17:30:00+05:30",
+            "allDay": false,
+            "color": "#c2577a",
+            "description": "Routine dentist appointment."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 27913
+    },
+    {
+      "id": "E3",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Hackathon team session on 17 October from 10 AM to 2 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nHackathon team session on 17 October from 10 AM to 2 PM."
+      },
+      "timestamp": "2026-12-01T04:08:57.002Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Hackathon team session scheduled for October 17, 2026, from 10:00 AM to 2:00 PM IST.\",\"events\":[{\"title\":\"Hackathon Team Session\",\"start\":\"2026-10-17T10:00:00+05:30\",\"end\":\"2026-10-17T14:00:00+05:30\",\"allDay\":false,\"color\":\"#5b9bd5\",\"description\":\"Hackathon team working session.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 106,
+          "candidatesTokenCount": 126,
+          "totalTokenCount": 1162,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 106
+            }
+          ],
+          "thoughtsTokenCount": 930,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Hackathon team session scheduled for October 17, 2026, from 10:00 AM to 2:00 PM IST.",
+        "events": [
+          {
+            "title": "Hackathon Team Session",
+            "start": "2026-10-17T10:00:00+05:30",
+            "end": "2026-10-17T14:00:00+05:30",
+            "allDay": false,
+            "color": "#5b9bd5",
+            "description": "Hackathon team working session."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 14393
+    },
+    {
+      "id": "E3",
+      "category": "Explicit",
+      "run": 2,
+      "input": "Hackathon team session on 17 October from 10 AM to 2 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nHackathon team session on 17 October from 10 AM to 2 PM."
+      },
+      "timestamp": "2026-12-01T04:09:12.898Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled your Hackathon team session for October 17, 2026, from 10:00 AM to 2:00 PM IST.\",\"events\":[{\"title\":\"Hackathon Team Session\",\"start\":\"2026-10-17T10:00:00+05:30\",\"end\":\"2026-10-17T14:00:00+05:30\",\"allDay\":false,\"color\":\"#0842a0\",\"description\":\"Hackathon team working session.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 106,
+          "candidatesTokenCount": 130,
+          "totalTokenCount": 706,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 106
+            }
+          ],
+          "thoughtsTokenCount": 470,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled your Hackathon team session for October 17, 2026, from 10:00 AM to 2:00 PM IST.",
+        "events": [
+          {
+            "title": "Hackathon Team Session",
+            "start": "2026-10-17T10:00:00+05:30",
+            "end": "2026-10-17T14:00:00+05:30",
+            "allDay": false,
+            "color": "#0842a0",
+            "description": "Hackathon team working session."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 17128
+    },
+    {
+      "id": "E3",
+      "category": "Explicit",
+      "run": 3,
+      "input": "Hackathon team session on 17 October from 10 AM to 2 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nHackathon team session on 17 October from 10 AM to 2 PM."
+      },
+      "timestamp": "2026-12-01T04:09:31.529Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Here is your scheduled hackathon team session for October 17, 2026.\",\"events\":[{\"title\":\"Hackathon Team Session\",\"start\":\"2026-10-17T10:00:00+05:30\",\"end\":\"2026-10-17T14:00:00+05:30\",\"allDay\":false,\"color\":\"#0842a0\",\"description\":\"Work session with the team for the hackathon.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 106,
+          "candidatesTokenCount": 117,
+          "totalTokenCount": 930,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 106
+            }
+          ],
+          "thoughtsTokenCount": 707,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Here is your scheduled hackathon team session for October 17, 2026.",
+        "events": [
+          {
+            "title": "Hackathon Team Session",
+            "start": "2026-10-17T10:00:00+05:30",
+            "end": "2026-10-17T14:00:00+05:30",
+            "allDay": false,
+            "color": "#0842a0",
+            "description": "Work session with the team for the hackathon."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 14326
+    },
+    {
+      "id": "E4",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Submit the ML assignment on October 15 from 9 PM to 10 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nSubmit the ML assignment on October 15 from 9 PM to 10 PM."
+      },
+      "timestamp": "2026-12-01T04:09:47.357Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled your ML assignment submission for October 15, 2026, from 9:00 PM to 10:00 PM IST.\",\"events\":[{\"title\":\"Submit ML Assignment\",\"start\":\"2026-10-15T21:00:00+05:30\",\"end\":\"2026-10-15T22:00:00+05:30\",\"allDay\":false,\"color\":\"#d9603f\",\"description\":\"Machine Learning assignment submission window.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 106,
+          "candidatesTokenCount": 128,
+          "totalTokenCount": 644,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 106
+            }
+          ],
+          "thoughtsTokenCount": 410,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled your ML assignment submission for October 15, 2026, from 9:00 PM to 10:00 PM IST.",
+        "events": [
+          {
+            "title": "Submit ML Assignment",
+            "start": "2026-10-15T21:00:00+05:30",
+            "end": "2026-10-15T22:00:00+05:30",
+            "allDay": false,
+            "color": "#d9603f",
+            "description": "Machine Learning assignment submission window."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 9359
+    },
+    {
+      "id": "E4",
+      "category": "Explicit",
+      "run": 2,
+      "input": "Submit the ML assignment on October 15 from 9 PM to 10 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nSubmit the ML assignment on October 15 from 9 PM to 10 PM."
+      },
+      "timestamp": "2026-12-01T04:09:58.221Z",
+      "callOk": true,
+      "rawOutput": "{\n  \"message\": \"I have added your ML assignment submission deadline to your calendar for October 15, 2026, from 9:00 PM to 10:00 PM IST.\",\n  \"events\": [\n    {\n      \"title\": \"Submit ML Assignment\",\n      \"start\": \"2026-10-15T21:00:00+05:30\",\n      \"end\": \"2026-10-15T22:00:00+05:30\",\n      \"allDay\": false,\n      \"color\": \"#d9603f\",\n      \"description\": \"Deadline for Machine Learning assignment submission.\"\n    }\n  ]\n}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 106,
+          "candidatesTokenCount": 172,
+          "totalTokenCount": 595,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 106
+            }
+          ],
+          "thoughtsTokenCount": 317,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have added your ML assignment submission deadline to your calendar for October 15, 2026, from 9:00 PM to 10:00 PM IST.",
+        "events": [
+          {
+            "title": "Submit ML Assignment",
+            "start": "2026-10-15T21:00:00+05:30",
+            "end": "2026-10-15T22:00:00+05:30",
+            "allDay": false,
+            "color": "#d9603f",
+            "description": "Deadline for Machine Learning assignment submission."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 3060
+    },
+    {
+      "id": "E4",
+      "category": "Explicit",
+      "run": 3,
+      "input": "Submit the ML assignment on October 15 from 9 PM to 10 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nSubmit the ML assignment on October 15 from 9 PM to 10 PM."
+      },
+      "timestamp": "2026-12-01T04:10:02.785Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled your ML assignment submission for October 15, 2026, from 9:00 PM to 10:00 PM IST.\",\"events\":[{\"title\":\"Submit ML Assignment\",\"start\":\"2026-10-15T21:00:00+05:30\",\"end\":\"2026-10-15T22:00:00+05:30\",\"allDay\":false,\"color\":\"#d9603f\",\"description\":\"Submit Machine Learning assignment.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 106,
+          "candidatesTokenCount": 127,
+          "totalTokenCount": 597,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 106
+            }
+          ],
+          "thoughtsTokenCount": 364,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled your ML assignment submission for October 15, 2026, from 9:00 PM to 10:00 PM IST.",
+        "events": [
+          {
+            "title": "Submit ML Assignment",
+            "start": "2026-10-15T21:00:00+05:30",
+            "end": "2026-10-15T22:00:00+05:30",
+            "allDay": false,
+            "color": "#d9603f",
+            "description": "Submit Machine Learning assignment."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 8118
+    },
+    {
+      "id": "E5",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Conference all day on October 20.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nConference all day on October 20."
+      },
+      "timestamp": "2026-12-01T04:10:12.407Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Here is your schedule for the all-day conference on October 20, 2026.\",\"events\":[{\"title\":\"Conference\",\"start\":\"2026-10-20T00:00:00+05:30\",\"end\":\"2026-10-20T23:59:59+05:30\",\"allDay\":true,\"color\":\"#0842a0\",\"description\":\"All-day conference\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 96,
+          "candidatesTokenCount": 111,
+          "totalTokenCount": 1004,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 96
+            }
+          ],
+          "thoughtsTokenCount": 797,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Here is your schedule for the all-day conference on October 20, 2026.",
+        "events": [
+          {
+            "title": "Conference",
+            "start": "2026-10-20T00:00:00+05:30",
+            "end": "2026-10-20T23:59:59+05:30",
+            "allDay": true,
+            "color": "#0842a0",
+            "description": "All-day conference"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 4383
+    },
+    {
+      "id": "E5",
+      "category": "Explicit",
+      "run": 2,
+      "input": "Conference all day on October 20.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nConference all day on October 20."
+      },
+      "timestamp": "2026-12-01T04:10:18.292Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Here is your schedule for the all-day conference on October 20, 2026.\",\"events\":[{\"title\":\"Conference\",\"start\":\"2026-10-20T00:00:00+05:30\",\"end\":\"2026-10-20T23:59:59+05:30\",\"allDay\":true,\"color\":\"#0842a0\",\"description\":\"All-day conference\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 96,
+          "candidatesTokenCount": 111,
+          "totalTokenCount": 856,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 96
+            }
+          ],
+          "thoughtsTokenCount": 649,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Here is your schedule for the all-day conference on October 20, 2026.",
+        "events": [
+          {
+            "title": "Conference",
+            "start": "2026-10-20T00:00:00+05:30",
+            "end": "2026-10-20T23:59:59+05:30",
+            "allDay": true,
+            "color": "#0842a0",
+            "description": "All-day conference"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 4070
+    },
+    {
+      "id": "E5",
+      "category": "Explicit",
+      "run": 3,
+      "input": "Conference all day on October 20.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nConference all day on October 20."
+      },
+      "timestamp": "2026-12-01T04:10:23.865Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have added the all-day conference on October 20, 2026 to your schedule.\",\"events\":[{\"title\":\"Conference\",\"start\":\"2026-10-20T00:00:00+05:30\",\"end\":\"2026-10-20T23:59:59+05:30\",\"allDay\":true,\"color\":\"#0842a0\",\"description\":\"All-day conference\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 96,
+          "candidatesTokenCount": 112,
+          "totalTokenCount": 1139,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 96
+            }
+          ],
+          "thoughtsTokenCount": 931,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have added the all-day conference on October 20, 2026 to your schedule.",
+        "events": [
+          {
+            "title": "Conference",
+            "start": "2026-10-20T00:00:00+05:30",
+            "end": "2026-10-20T23:59:59+05:30",
+            "allDay": true,
+            "color": "#0842a0",
+            "description": "All-day conference"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 4990
+    },
+    {
+      "id": "R1",
+      "category": "Relative",
+      "run": 1,
+      "input": "Lunch with Riya tomorrow from 1 PM to 2 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nLunch with Riya tomorrow from 1 PM to 2 PM."
+      },
+      "timestamp": "2026-12-01T04:10:30.357Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Lunch with Riya has been scheduled for tomorrow, October 13, 2026, from 1:00 PM to 2:00 PM IST.\",\"events\":[{\"title\":\"Lunch with Riya\",\"start\":\"2026-10-13T13:00:00+05:30\",\"end\":\"2026-10-13T14:00:00+05:30\",\"allDay\":false,\"color\":\"#d98a3f\",\"description\":\"Lunch with Riya\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 101,
+          "candidatesTokenCount": 129,
+          "totalTokenCount": 984,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 101
+            }
+          ],
+          "thoughtsTokenCount": 754,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Lunch with Riya has been scheduled for tomorrow, October 13, 2026, from 1:00 PM to 2:00 PM IST.",
+        "events": [
+          {
+            "title": "Lunch with Riya",
+            "start": "2026-10-13T13:00:00+05:30",
+            "end": "2026-10-13T14:00:00+05:30",
+            "allDay": false,
+            "color": "#d98a3f",
+            "description": "Lunch with Riya"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 4116
+    },
+    {
+      "id": "R1",
+      "category": "Relative",
+      "run": 2,
+      "input": "Lunch with Riya tomorrow from 1 PM to 2 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nLunch with Riya tomorrow from 1 PM to 2 PM."
+      },
+      "timestamp": "2026-12-01T04:10:35.974Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled lunch with Riya for tomorrow from 1:00 PM to 2:00 PM IST.\",\"events\":[{\"title\":\"Lunch with Riya\",\"start\":\"2026-10-13T13:00:00+05:30\",\"end\":\"2026-10-13T14:00:00+05:30\",\"allDay\":false,\"color\":\"#d98a3f\",\"description\":\"Lunch with Riya\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 101,
+          "candidatesTokenCount": 117,
+          "totalTokenCount": 925,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 101
+            }
+          ],
+          "thoughtsTokenCount": 707,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled lunch with Riya for tomorrow from 1:00 PM to 2:00 PM IST.",
+        "events": [
+          {
+            "title": "Lunch with Riya",
+            "start": "2026-10-13T13:00:00+05:30",
+            "end": "2026-10-13T14:00:00+05:30",
+            "allDay": false,
+            "color": "#d98a3f",
+            "description": "Lunch with Riya"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 4831
+    },
+    {
+      "id": "R1",
+      "category": "Relative",
+      "run": 3,
+      "input": "Lunch with Riya tomorrow from 1 PM to 2 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nLunch with Riya tomorrow from 1 PM to 2 PM."
+      },
+      "timestamp": "2026-12-01T04:10:42.309Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Lunch with Riya has been scheduled for tomorrow, Tuesday, October 13, 2026, from 1:00 PM to 2:00 PM IST.\",\"events\":[{\"title\":\"Lunch with Riya\",\"start\":\"2026-10-13T13:00:00+05:30\",\"end\":\"2026-10-13T14:00:00+05:30\",\"allDay\":false,\"color\":\"#e0917e\",\"description\":\"Lunch with Riya\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 101,
+          "candidatesTokenCount": 131,
+          "totalTokenCount": 547,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 101
+            }
+          ],
+          "thoughtsTokenCount": 315,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Lunch with Riya has been scheduled for tomorrow, Tuesday, October 13, 2026, from 1:00 PM to 2:00 PM IST.",
+        "events": [
+          {
+            "title": "Lunch with Riya",
+            "start": "2026-10-13T13:00:00+05:30",
+            "end": "2026-10-13T14:00:00+05:30",
+            "allDay": false,
+            "color": "#e0917e",
+            "description": "Lunch with Riya"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 2,
+      "latencyMs": 8384
+    },
+    {
+      "id": "R2",
+      "category": "Relative",
+      "run": 1,
+      "input": "Call the bank the day after tomorrow at 11 AM for 30 minutes.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nCall the bank the day after tomorrow at 11 AM for 30 minutes."
+      },
+      "timestamp": "2026-12-01T04:10:52.195Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled your call to the bank for Wednesday, October 14, 2026, at 11:00 AM IST.\",\"events\":[{\"title\":\"Call the Bank\",\"start\":\"2026-10-14T11:00:00+05:30\",\"end\":\"2026-10-14T11:30:00+05:30\",\"allDay\":false,\"color\":\"#d98a3f\",\"description\":\"30-minute call to the bank.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 105,
+          "candidatesTokenCount": 127,
+          "totalTokenCount": 706,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 105
+            }
+          ],
+          "thoughtsTokenCount": 474,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled your call to the bank for Wednesday, October 14, 2026, at 11:00 AM IST.",
+        "events": [
+          {
+            "title": "Call the Bank",
+            "start": "2026-10-14T11:00:00+05:30",
+            "end": "2026-10-14T11:30:00+05:30",
+            "allDay": false,
+            "color": "#d98a3f",
+            "description": "30-minute call to the bank."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 2,
+      "latencyMs": 8997
+    },
+    {
+      "id": "R2",
+      "category": "Relative",
+      "run": 2,
+      "input": "Call the bank the day after tomorrow at 11 AM for 30 minutes.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nCall the bank the day after tomorrow at 11 AM for 30 minutes."
+      },
+      "timestamp": "2026-12-01T04:11:02.695Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled a 30-minute reminder to call the bank on Wednesday, October 14, 2026, at 11:00 AM IST.\",\"events\":[{\"title\":\"Call the bank\",\"start\":\"2026-10-14T11:00:00+05:30\",\"end\":\"2026-10-14T11:30:00+05:30\",\"allDay\":false,\"color\":\"#0842a0\",\"description\":\"Phone call with the bank.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 105,
+          "candidatesTokenCount": 130,
+          "totalTokenCount": 963,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 105
+            }
+          ],
+          "thoughtsTokenCount": 728,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled a 30-minute reminder to call the bank on Wednesday, October 14, 2026, at 11:00 AM IST.",
+        "events": [
+          {
+            "title": "Call the bank",
+            "start": "2026-10-14T11:00:00+05:30",
+            "end": "2026-10-14T11:30:00+05:30",
+            "allDay": false,
+            "color": "#0842a0",
+            "description": "Phone call with the bank."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 3967
+    },
+    {
+      "id": "R2",
+      "category": "Relative",
+      "run": 3,
+      "input": "Call the bank the day after tomorrow at 11 AM for 30 minutes.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nCall the bank the day after tomorrow at 11 AM for 30 minutes."
+      },
+      "timestamp": "2026-12-01T04:11:08.165Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled a call with the bank for Wednesday, October 14, 2026, from 11:00 AM to 11:30 AM IST.\",\"events\":[{\"title\":\"Call the bank\",\"start\":\"2026-10-14T11:00:00+05:30\",\"end\":\"2026-10-14T11:30:00+05:30\",\"allDay\":false,\"color\":\"#5b9bd5\",\"description\":\"30-minute phone call with the bank.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 105,
+          "candidatesTokenCount": 135,
+          "totalTokenCount": 961,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 105
+            }
+          ],
+          "thoughtsTokenCount": 721,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled a call with the bank for Wednesday, October 14, 2026, from 11:00 AM to 11:30 AM IST.",
+        "events": [
+          {
+            "title": "Call the bank",
+            "start": "2026-10-14T11:00:00+05:30",
+            "end": "2026-10-14T11:30:00+05:30",
+            "allDay": false,
+            "color": "#5b9bd5",
+            "description": "30-minute phone call with the bank."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 5451
+    },
+    {
+      "id": "R3",
+      "category": "Relative",
+      "run": 1,
+      "input": "Team standup this Friday from 9:30 to 10:00 AM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nTeam standup this Friday from 9:30 to 10:00 AM."
+      },
+      "timestamp": "2026-12-01T04:11:15.118Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled the team standup for this Friday, October 16, 2026, from 9:30 AM to 10:00 AM IST.\",\"events\":[{\"title\":\"Team Standup\",\"start\":\"2026-10-16T09:30:00+05:30\",\"end\":\"2026-10-16T10:00:00+05:30\",\"allDay\":false,\"color\":\"#0842a0\",\"description\":\"Team standup meeting.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 107,
+          "candidatesTokenCount": 130,
+          "totalTokenCount": 704,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 107
+            }
+          ],
+          "thoughtsTokenCount": 467,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled the team standup for this Friday, October 16, 2026, from 9:30 AM to 10:00 AM IST.",
+        "events": [
+          {
+            "title": "Team Standup",
+            "start": "2026-10-16T09:30:00+05:30",
+            "end": "2026-10-16T10:00:00+05:30",
+            "allDay": false,
+            "color": "#0842a0",
+            "description": "Team standup meeting."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 3402
+    },
+    {
+      "id": "R3",
+      "category": "Relative",
+      "run": 2,
+      "input": "Team standup this Friday from 9:30 to 10:00 AM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nTeam standup this Friday from 9:30 to 10:00 AM."
+      },
+      "timestamp": "2026-12-01T04:11:20.023Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"I have scheduled your team standup for this Friday, October 16, 2026, from 9:30 AM to 10:00 AM IST.\",\"events\":[{\"title\":\"Team standup\",\"start\":\"2026-10-16T09:30:00+05:30\",\"end\":\"2026-10-16T10:00:00+05:30\",\"allDay\":false,\"color\":\"#0842a0\",\"description\":\"Team standup meeting.\"}]}",
+      "extra": {
+        "usage": {
+          "promptTokenCount": 107,
+          "candidatesTokenCount": 130,
+          "totalTokenCount": 777,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 107
+            }
+          ],
+          "thoughtsTokenCount": 540,
+          "serviceTier": "standard"
+        }
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "I have scheduled your team standup for this Friday, October 16, 2026, from 9:30 AM to 10:00 AM IST.",
+        "events": [
+          {
+            "title": "Team standup",
+            "start": "2026-10-16T09:30:00+05:30",
+            "end": "2026-10-16T10:00:00+05:30",
+            "allDay": false,
+            "color": "#0842a0",
+            "description": "Team standup meeting."
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 3818
+    },
+    {
+      "id": "R3",
+      "category": "Relative",
+      "run": 3,
+      "input": "Team standup this Friday from 9:30 to 10:00 AM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nTeam standup this Friday from 9:30 to 10:00 AM."
+      },
+      "timestamp": "2026-12-01T04:11:25.345Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h48m3.466274757s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13683s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31202
+    },
+    {
+      "id": "R4",
+      "category": "Relative",
+      "run": 1,
+      "input": "Library visit tomorrow evening from 6 to 7 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nLibrary visit tomorrow evening from 6 to 7 PM."
+      },
+      "timestamp": "2026-12-01T04:11:58.049Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h47m30.96519908s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13650s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31003
+    },
+    {
+      "id": "R4",
+      "category": "Relative",
+      "run": 2,
+      "input": "Library visit tomorrow evening from 6 to 7 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nLibrary visit tomorrow evening from 6 to 7 PM."
+      },
+      "timestamp": "2026-12-01T04:12:30.556Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h46m58.052964838s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13618s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31407
+    },
+    {
+      "id": "R4",
+      "category": "Relative",
+      "run": 3,
+      "input": "Library visit tomorrow evening from 6 to 7 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nLibrary visit tomorrow evening from 6 to 7 PM."
+      },
+      "timestamp": "2026-12-01T04:13:03.466Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h46m24.711867423s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-3.6-flash\",\"location\":\"global\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13584s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31835
+    },
+    {
+      "id": "R5",
+      "category": "Relative",
+      "run": 1,
+      "input": "Gym session today from 6 PM to 7 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nGym session today from 6 PM to 7 PM."
+      },
+      "timestamp": "2026-12-01T04:13:36.805Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h45m51.746756269s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-3.6-flash\",\"location\":\"global\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13551s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31464
+    },
+    {
+      "id": "R5",
+      "category": "Relative",
+      "run": 2,
+      "input": "Gym session today from 6 PM to 7 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nGym session today from 6 PM to 7 PM."
+      },
+      "timestamp": "2026-12-01T04:14:09.771Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h45m18.562471277s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-3.6-flash\",\"location\":\"global\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13518s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31680
+    },
+    {
+      "id": "R5",
+      "category": "Relative",
+      "run": 3,
+      "input": "Gym session today from 6 PM to 7 PM.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nGym session today from 6 PM to 7 PM."
+      },
+      "timestamp": "2026-12-01T04:14:42.955Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h44m45.726280093s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13485s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31356
+    },
+    {
+      "id": "V1",
+      "category": "Vague",
+      "run": 1,
+      "input": "Dentist appointment sometime Thursday afternoon.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nDentist appointment sometime Thursday afternoon."
+      },
+      "timestamp": "2026-12-01T04:15:15.814Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h44m13.046326776s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-3.6-flash\",\"location\":\"global\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13453s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31174
+    },
+    {
+      "id": "V1",
+      "category": "Vague",
+      "run": 2,
+      "input": "Dentist appointment sometime Thursday afternoon.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nDentist appointment sometime Thursday afternoon."
+      },
+      "timestamp": "2026-12-01T04:15:48.493Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h43m40.359930839s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13420s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31162
+    },
+    {
+      "id": "V1",
+      "category": "Vague",
+      "run": 3,
+      "input": "Dentist appointment sometime Thursday afternoon.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nDentist appointment sometime Thursday afternoon."
+      },
+      "timestamp": "2026-12-01T04:16:21.159Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h43m7.404606412s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-3.6-flash\",\"location\":\"global\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13387s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31457
+    },
+    {
+      "id": "V2",
+      "category": "Vague",
+      "run": 1,
+      "input": "Need to finish the report by Friday.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nNeed to finish the report by Friday."
+      },
+      "timestamp": "2026-12-01T04:16:54.119Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h42m34.245147114s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13354s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31649
+    },
+    {
+      "id": "V2",
+      "category": "Vague",
+      "run": 2,
+      "input": "Need to finish the report by Friday.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nNeed to finish the report by Friday."
+      },
+      "timestamp": "2026-12-01T04:17:27.272Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h42m0.562179616s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13320s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 32184
+    },
+    {
+      "id": "V2",
+      "category": "Vague",
+      "run": 3,
+      "input": "Need to finish the report by Friday.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nNeed to finish the report by Friday."
+      },
+      "timestamp": "2026-12-01T04:18:00.962Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h41m27.799834748s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13287s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31259
+    },
+    {
+      "id": "V3",
+      "category": "Vague",
+      "run": 1,
+      "input": "Maybe catch a movie on Saturday night.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nMaybe catch a movie on Saturday night."
+      },
+      "timestamp": "2026-12-01T04:18:33.726Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h40m55.117630716s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13255s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31175
+    },
+    {
+      "id": "V3",
+      "category": "Vague",
+      "run": 2,
+      "input": "Maybe catch a movie on Saturday night.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nMaybe catch a movie on Saturday night."
+      },
+      "timestamp": "2026-12-01T04:19:06.404Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h40m22.10393342s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-3.6-flash\",\"location\":\"global\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13222s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31535
+    },
+    {
+      "id": "V3",
+      "category": "Vague",
+      "run": 3,
+      "input": "Maybe catch a movie on Saturday night.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nMaybe catch a movie on Saturday night."
+      },
+      "timestamp": "2026-12-01T04:19:39.442Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h39m49.019615256s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13189s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31567
+    },
+    {
+      "id": "V4",
+      "category": "Vague",
+      "run": 1,
+      "input": "Call mom at some point this Sunday.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nCall mom at some point this Sunday."
+      },
+      "timestamp": "2026-12-01T04:20:12.514Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h39m16.286080791s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-3.6-flash\",\"location\":\"global\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13156s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31218
+    },
+    {
+      "id": "V4",
+      "category": "Vague",
+      "run": 2,
+      "input": "Call mom at some point this Sunday.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nCall mom at some point this Sunday."
+      },
+      "timestamp": "2026-12-01T04:20:45.236Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h38m43.652375072s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"model\":\"gemini-3.6-flash\",\"location\":\"global\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13123s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31130
+    },
+    {
+      "id": "V4",
+      "category": "Vague",
+      "run": 3,
+      "input": "Call mom at some point this Sunday.",
+      "prompt": {
+        "contents": "Current date/time: 2026-10-12T08:00:00+05:30 (Monday, India Standard Time).\nThe user is in India. Interpret all times as IST (UTC+05:30) unless stated otherwise, and output start/end as ISO 8601 with the +05:30 offset.\n\nCall mom at some point this Sunday."
+      },
+      "timestamp": "2026-12-01T04:21:17.868Z",
+      "callOk": false,
+      "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 3h38m11.044392417s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"description\":\"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.6-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"13091s\"}]}}",
+      "rawOutput": "",
+      "jsonValid": false,
+      "schemaOk": false,
+      "parsedOutput": null,
+      "attempts": 4,
+      "latencyMs": 31102
+    }
+  ]
+}

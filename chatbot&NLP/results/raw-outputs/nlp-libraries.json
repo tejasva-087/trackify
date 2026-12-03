@@ -1,0 +1,1494 @@
+{
+  "meta": {
+    "backend": "nlp",
+    "fixedClock": "2026-10-12T08:00:00+05:30",
+    "runsPerInput": 1,
+    "dryRun": false,
+    "engine": "compromise (clauses) + chrono-node (dates)",
+    "options": {
+      "forwardDate": true
+    },
+    "referenceInstant": "2026-10-12T08:00:00+05:30",
+    "timezoneOffsetMinutes": 330
+  },
+  "records": [
+    {
+      "id": "E1",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Project meeting on October 14 from 3 PM to 4 PM.",
+      "prompt": {
+        "input": "Project meeting on October 14 from 3 PM to 4 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.267Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Project meeting on .\",\"description\":\"Extracted from text: \\\"Project meeting on October 14 from 3 PM to 4 PM.\\\"\",\"start\":\"2026-10-14T15:00:00+05:30\",\"end\":\"2026-10-14T16:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"15:00\",\"endTime\":\"16:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Project meeting on October 14 from 3 PM to 4 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Project meeting on October 14 from 3 PM to 4 PM.",
+            "matchedText": "October 14 from 3 PM to 4 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Project meeting on .",
+            "description": "Extracted from text: \"Project meeting on October 14 from 3 PM to 4 PM.\"",
+            "start": "2026-10-14T15:00:00+05:30",
+            "end": "2026-10-14T16:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "15:00",
+            "endTime": "16:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 39
+    },
+    {
+      "id": "E2",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Dentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM.",
+      "prompt": {
+        "input": "Dentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.306Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Dentist appointment on .\",\"description\":\"Extracted from text: \\\"Dentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM.\\\"\",\"start\":\"2026-10-16T16:30:00+05:30\",\"end\":\"2026-10-16T17:30:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"16:30\",\"endTime\":\"17:30\"}]}",
+      "extra": {
+        "clauses": [
+          "Dentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Dentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM.",
+            "matchedText": "October 16, 2026 from 4:30 PM to 5:30 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Dentist appointment on .",
+            "description": "Extracted from text: \"Dentist appointment on October 16, 2026 from 4:30 PM to 5:30 PM.\"",
+            "start": "2026-10-16T16:30:00+05:30",
+            "end": "2026-10-16T17:30:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "16:30",
+            "endTime": "17:30"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 7
+    },
+    {
+      "id": "E3",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Hackathon team session on 17 October from 10 AM to 2 PM.",
+      "prompt": {
+        "input": "Hackathon team session on 17 October from 10 AM to 2 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.313Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Hackathon team session .\",\"description\":\"Extracted from text: \\\"Hackathon team session on 17 October from 10 AM to 2 PM.\\\"\",\"start\":\"2026-10-17T10:00:00+05:30\",\"end\":\"2026-10-17T14:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"10:00\",\"endTime\":\"14:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Hackathon team session on 17 October from 10 AM to 2 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Hackathon team session on 17 October from 10 AM to 2 PM.",
+            "matchedText": "on 17 October from 10 AM to 2 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Hackathon team session .",
+            "description": "Extracted from text: \"Hackathon team session on 17 October from 10 AM to 2 PM.\"",
+            "start": "2026-10-17T10:00:00+05:30",
+            "end": "2026-10-17T14:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "10:00",
+            "endTime": "14:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "E4",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Submit the ML assignment on October 15 from 9 PM to 10 PM.",
+      "prompt": {
+        "input": "Submit the ML assignment on October 15 from 9 PM to 10 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.315Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Submit the ML assignment on .\",\"description\":\"Extracted from text: \\\"Submit the ML assignment on October 15 from 9 PM to 10 PM.\\\"\",\"start\":\"2026-10-15T21:00:00+05:30\",\"end\":\"2026-10-15T22:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"21:00\",\"endTime\":\"22:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Submit the ML assignment on October 15 from 9 PM to 10 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Submit the ML assignment on October 15 from 9 PM to 10 PM.",
+            "matchedText": "October 15 from 9 PM to 10 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Submit the ML assignment on .",
+            "description": "Extracted from text: \"Submit the ML assignment on October 15 from 9 PM to 10 PM.\"",
+            "start": "2026-10-15T21:00:00+05:30",
+            "end": "2026-10-15T22:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "21:00",
+            "endTime": "22:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "E5",
+      "category": "Explicit",
+      "run": 1,
+      "input": "Conference all day on October 20.",
+      "prompt": {
+        "input": "Conference all day on October 20.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.316Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Conference all day on .\",\"description\":\"Extracted from text: \\\"Conference all day on October 20.\\\"\",\"start\":\"2026-10-20T12:00:00+05:30\",\"end\":\"2026-10-20T13:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null}]}",
+      "extra": {
+        "clauses": [
+          "Conference all day on October 20."
+        ],
+        "matches": [
+          {
+            "clause": "Conference all day on October 20.",
+            "matchedText": "October 20",
+            "hourCertain": false
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Conference all day on .",
+            "description": "Extracted from text: \"Conference all day on October 20.\"",
+            "start": "2026-10-20T12:00:00+05:30",
+            "end": "2026-10-20T13:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "R1",
+      "category": "Relative",
+      "run": 1,
+      "input": "Lunch with Riya tomorrow from 1 PM to 2 PM.",
+      "prompt": {
+        "input": "Lunch with Riya tomorrow from 1 PM to 2 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.317Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Lunch with Riya .\",\"description\":\"Extracted from text: \\\"Lunch with Riya tomorrow from 1 PM to 2 PM.\\\"\",\"start\":\"2026-10-13T13:00:00+05:30\",\"end\":\"2026-10-13T14:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"13:00\",\"endTime\":\"14:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Lunch with Riya tomorrow from 1 PM to 2 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Lunch with Riya tomorrow from 1 PM to 2 PM.",
+            "matchedText": "tomorrow from 1 PM to 2 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Lunch with Riya .",
+            "description": "Extracted from text: \"Lunch with Riya tomorrow from 1 PM to 2 PM.\"",
+            "start": "2026-10-13T13:00:00+05:30",
+            "end": "2026-10-13T14:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "13:00",
+            "endTime": "14:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "R2",
+      "category": "Relative",
+      "run": 1,
+      "input": "Call the bank the day after tomorrow at 11 AM for 30 minutes.",
+      "prompt": {
+        "input": "Call the bank the day after tomorrow at 11 AM for 30 minutes.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.318Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 2 event(s).\",\"events\":[{\"title\":\"Call the bank  for 30 minutes.\",\"description\":\"Extracted from text: \\\"Call the bank the day after tomorrow at 11 AM for 30 minutes.\\\"\",\"start\":\"2026-10-14T11:00:00+05:30\",\"end\":\"2026-10-14T12:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"11:00\",\"endTime\":null},{\"title\":\"Call the bank the day after tomorrow at 11 AM .\",\"description\":\"Extracted from text: \\\"Call the bank the day after tomorrow at 11 AM for 30 minutes.\\\"\",\"start\":\"2026-10-12T08:30:00+05:30\",\"end\":\"2026-10-12T09:30:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"08:30\",\"endTime\":null}]}",
+      "extra": {
+        "clauses": [
+          "Call the bank the day after tomorrow at 11 AM for 30 minutes."
+        ],
+        "matches": [
+          {
+            "clause": "Call the bank the day after tomorrow at 11 AM for 30 minutes.",
+            "matchedText": "the day after tomorrow at 11 AM",
+            "hourCertain": true
+          },
+          {
+            "clause": "Call the bank the day after tomorrow at 11 AM for 30 minutes.",
+            "matchedText": "for 30 minutes",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 2 event(s).",
+        "events": [
+          {
+            "title": "Call the bank  for 30 minutes.",
+            "description": "Extracted from text: \"Call the bank the day after tomorrow at 11 AM for 30 minutes.\"",
+            "start": "2026-10-14T11:00:00+05:30",
+            "end": "2026-10-14T12:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "11:00",
+            "endTime": null
+          },
+          {
+            "title": "Call the bank the day after tomorrow at 11 AM .",
+            "description": "Extracted from text: \"Call the bank the day after tomorrow at 11 AM for 30 minutes.\"",
+            "start": "2026-10-12T08:30:00+05:30",
+            "end": "2026-10-12T09:30:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "08:30",
+            "endTime": null
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 2
+    },
+    {
+      "id": "R3",
+      "category": "Relative",
+      "run": 1,
+      "input": "Team standup this Friday from 9:30 to 10:00 AM.",
+      "prompt": {
+        "input": "Team standup this Friday from 9:30 to 10:00 AM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.320Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Team standup .\",\"description\":\"Extracted from text: \\\"Team standup this Friday from 9:30 to 10:00 AM.\\\"\",\"start\":\"2026-10-16T09:30:00+05:30\",\"end\":\"2026-10-16T10:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"09:30\",\"endTime\":\"10:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Team standup this Friday from 9:30 to 10:00 AM."
+        ],
+        "matches": [
+          {
+            "clause": "Team standup this Friday from 9:30 to 10:00 AM.",
+            "matchedText": "this Friday from 9:30 to 10:00 AM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Team standup .",
+            "description": "Extracted from text: \"Team standup this Friday from 9:30 to 10:00 AM.\"",
+            "start": "2026-10-16T09:30:00+05:30",
+            "end": "2026-10-16T10:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "09:30",
+            "endTime": "10:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "R4",
+      "category": "Relative",
+      "run": 1,
+      "input": "Library visit tomorrow evening from 6 to 7 PM.",
+      "prompt": {
+        "input": "Library visit tomorrow evening from 6 to 7 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.321Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Library visit .\",\"description\":\"Extracted from text: \\\"Library visit tomorrow evening from 6 to 7 PM.\\\"\",\"start\":\"2026-10-13T18:00:00+05:30\",\"end\":\"2026-10-13T19:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"18:00\",\"endTime\":\"19:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Library visit tomorrow evening from 6 to 7 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Library visit tomorrow evening from 6 to 7 PM.",
+            "matchedText": "tomorrow evening from 6 to 7 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Library visit .",
+            "description": "Extracted from text: \"Library visit tomorrow evening from 6 to 7 PM.\"",
+            "start": "2026-10-13T18:00:00+05:30",
+            "end": "2026-10-13T19:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "18:00",
+            "endTime": "19:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "R5",
+      "category": "Relative",
+      "run": 1,
+      "input": "Gym session today from 6 PM to 7 PM.",
+      "prompt": {
+        "input": "Gym session today from 6 PM to 7 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.322Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Gym session .\",\"description\":\"Extracted from text: \\\"Gym session today from 6 PM to 7 PM.\\\"\",\"start\":\"2026-10-12T18:00:00+05:30\",\"end\":\"2026-10-12T19:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"18:00\",\"endTime\":\"19:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Gym session today from 6 PM to 7 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Gym session today from 6 PM to 7 PM.",
+            "matchedText": "today from 6 PM to 7 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Gym session .",
+            "description": "Extracted from text: \"Gym session today from 6 PM to 7 PM.\"",
+            "start": "2026-10-12T18:00:00+05:30",
+            "end": "2026-10-12T19:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "18:00",
+            "endTime": "19:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "V1",
+      "category": "Vague",
+      "run": 1,
+      "input": "Dentist appointment sometime Thursday afternoon.",
+      "prompt": {
+        "input": "Dentist appointment sometime Thursday afternoon.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.323Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Dentist appointment sometime .\",\"description\":\"Extracted from text: \\\"Dentist appointment sometime Thursday afternoon.\\\"\",\"start\":\"2026-10-15T15:00:00+05:30\",\"end\":\"2026-10-15T16:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null}]}",
+      "extra": {
+        "clauses": [
+          "Dentist appointment sometime Thursday afternoon."
+        ],
+        "matches": [
+          {
+            "clause": "Dentist appointment sometime Thursday afternoon.",
+            "matchedText": "Thursday afternoon",
+            "hourCertain": false
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Dentist appointment sometime .",
+            "description": "Extracted from text: \"Dentist appointment sometime Thursday afternoon.\"",
+            "start": "2026-10-15T15:00:00+05:30",
+            "end": "2026-10-15T16:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "V2",
+      "category": "Vague",
+      "run": 1,
+      "input": "Need to finish the report by Friday.",
+      "prompt": {
+        "input": "Need to finish the report by Friday.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.324Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Need to finish the report by .\",\"description\":\"Extracted from text: \\\"Need to finish the report by Friday.\\\"\",\"start\":\"2026-10-16T12:00:00+05:30\",\"end\":\"2026-10-16T13:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null}]}",
+      "extra": {
+        "clauses": [
+          "Need to finish the report by Friday."
+        ],
+        "matches": [
+          {
+            "clause": "Need to finish the report by Friday.",
+            "matchedText": "Friday",
+            "hourCertain": false
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Need to finish the report by .",
+            "description": "Extracted from text: \"Need to finish the report by Friday.\"",
+            "start": "2026-10-16T12:00:00+05:30",
+            "end": "2026-10-16T13:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "V3",
+      "category": "Vague",
+      "run": 1,
+      "input": "Maybe catch a movie on Saturday night.",
+      "prompt": {
+        "input": "Maybe catch a movie on Saturday night.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.325Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Maybe catch a movie .\",\"description\":\"Extracted from text: \\\"Maybe catch a movie on Saturday night.\\\"\",\"start\":\"2026-10-17T20:00:00+05:30\",\"end\":\"2026-10-17T21:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null}]}",
+      "extra": {
+        "clauses": [
+          "Maybe catch a movie on Saturday night."
+        ],
+        "matches": [
+          {
+            "clause": "Maybe catch a movie on Saturday night.",
+            "matchedText": "on Saturday night",
+            "hourCertain": false
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Maybe catch a movie .",
+            "description": "Extracted from text: \"Maybe catch a movie on Saturday night.\"",
+            "start": "2026-10-17T20:00:00+05:30",
+            "end": "2026-10-17T21:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "V4",
+      "category": "Vague",
+      "run": 1,
+      "input": "Call mom at some point this Sunday.",
+      "prompt": {
+        "input": "Call mom at some point this Sunday.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.325Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Call mom at some point .\",\"description\":\"Extracted from text: \\\"Call mom at some point this Sunday.\\\"\",\"start\":\"2026-10-18T12:00:00+05:30\",\"end\":\"2026-10-18T13:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null}]}",
+      "extra": {
+        "clauses": [
+          "Call mom at some point this Sunday."
+        ],
+        "matches": [
+          {
+            "clause": "Call mom at some point this Sunday.",
+            "matchedText": "this Sunday",
+            "hourCertain": false
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Call mom at some point .",
+            "description": "Extracted from text: \"Call mom at some point this Sunday.\"",
+            "start": "2026-10-18T12:00:00+05:30",
+            "end": "2026-10-18T13:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "M1",
+      "category": "Multi-event",
+      "run": 1,
+      "input": "Gym tomorrow from 7 to 8 AM, then the DBMS lecture from 9 to 10 AM, and lunch from 1 to 2 PM.",
+      "prompt": {
+        "input": "Gym tomorrow from 7 to 8 AM, then the DBMS lecture from 9 to 10 AM, and lunch from 1 to 2 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.326Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 3 event(s).\",\"events\":[{\"title\":\"Gym ,\",\"description\":\"Extracted from text: \\\"Gym tomorrow from 7 to 8 AM,\\\"\",\"start\":\"2026-10-13T07:00:00+05:30\",\"end\":\"2026-10-13T08:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"07:00\",\"endTime\":\"08:00\"},{\"title\":\"Then the DBMS lecture ,\",\"description\":\"Extracted from text: \\\"then the DBMS lecture from 9 to 10 AM,\\\"\",\"start\":\"2026-10-12T09:00:00+05:30\",\"end\":\"2026-10-12T10:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"09:00\",\"endTime\":\"10:00\"},{\"title\":\"Lunch .\",\"description\":\"Extracted from text: \\\"and lunch from 1 to 2 PM.\\\"\",\"start\":\"2026-10-12T13:00:00+05:30\",\"end\":\"2026-10-12T14:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"13:00\",\"endTime\":\"14:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Gym tomorrow from 7 to 8 AM,",
+          "then the DBMS lecture from 9 to 10 AM,",
+          "and lunch from 1 to 2 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Gym tomorrow from 7 to 8 AM,",
+            "matchedText": "tomorrow from 7 to 8 AM",
+            "hourCertain": true
+          },
+          {
+            "clause": "then the DBMS lecture from 9 to 10 AM,",
+            "matchedText": "from 9 to 10 AM",
+            "hourCertain": true
+          },
+          {
+            "clause": "and lunch from 1 to 2 PM.",
+            "matchedText": "from 1 to 2 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 3 event(s).",
+        "events": [
+          {
+            "title": "Gym ,",
+            "description": "Extracted from text: \"Gym tomorrow from 7 to 8 AM,\"",
+            "start": "2026-10-13T07:00:00+05:30",
+            "end": "2026-10-13T08:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "07:00",
+            "endTime": "08:00"
+          },
+          {
+            "title": "Then the DBMS lecture ,",
+            "description": "Extracted from text: \"then the DBMS lecture from 9 to 10 AM,\"",
+            "start": "2026-10-12T09:00:00+05:30",
+            "end": "2026-10-12T10:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "09:00",
+            "endTime": "10:00"
+          },
+          {
+            "title": "Lunch .",
+            "description": "Extracted from text: \"and lunch from 1 to 2 PM.\"",
+            "start": "2026-10-12T13:00:00+05:30",
+            "end": "2026-10-12T14:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "13:00",
+            "endTime": "14:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "M2",
+      "category": "Multi-event",
+      "run": 1,
+      "input": "On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.",
+      "prompt": {
+        "input": "On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.328Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 3 event(s).\",\"events\":[{\"title\":\"I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.\",\"description\":\"Extracted from text: \\\"On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.\\\"\",\"start\":\"2026-10-14T12:00:00+05:30\",\"end\":\"2026-10-14T13:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null},{\"title\":\"On Wednesday I have a supervisor meeting  and a project meeting from 3 to 4 PM.\",\"description\":\"Extracted from text: \\\"On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.\\\"\",\"start\":\"2026-10-12T11:00:00+05:30\",\"end\":\"2026-10-12T11:30:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"11:00\",\"endTime\":\"11:30\"},{\"title\":\"On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting .\",\"description\":\"Extracted from text: \\\"On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.\\\"\",\"start\":\"2026-10-12T15:00:00+05:30\",\"end\":\"2026-10-12T16:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"15:00\",\"endTime\":\"16:00\"}]}",
+      "extra": {
+        "clauses": [
+          "On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM."
+        ],
+        "matches": [
+          {
+            "clause": "On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.",
+            "matchedText": "On Wednesday",
+            "hourCertain": false
+          },
+          {
+            "clause": "On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.",
+            "matchedText": "from 11 to 11:30 AM",
+            "hourCertain": true
+          },
+          {
+            "clause": "On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.",
+            "matchedText": "from 3 to 4 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 3 event(s).",
+        "events": [
+          {
+            "title": "I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.",
+            "description": "Extracted from text: \"On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.\"",
+            "start": "2026-10-14T12:00:00+05:30",
+            "end": "2026-10-14T13:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          },
+          {
+            "title": "On Wednesday I have a supervisor meeting  and a project meeting from 3 to 4 PM.",
+            "description": "Extracted from text: \"On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.\"",
+            "start": "2026-10-12T11:00:00+05:30",
+            "end": "2026-10-12T11:30:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "11:00",
+            "endTime": "11:30"
+          },
+          {
+            "title": "On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting .",
+            "description": "Extracted from text: \"On Wednesday I have a supervisor meeting from 11 to 11:30 AM and a project meeting from 3 to 4 PM.\"",
+            "start": "2026-10-12T15:00:00+05:30",
+            "end": "2026-10-12T16:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "15:00",
+            "endTime": "16:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "M3",
+      "category": "Multi-event",
+      "run": 1,
+      "input": "On Friday: study group from 5 to 6 PM, then dinner with friends from 8 to 10 PM.",
+      "prompt": {
+        "input": "On Friday: study group from 5 to 6 PM, then dinner with friends from 8 to 10 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.329Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 3 event(s).\",\"events\":[{\"title\":\":\",\"description\":\"Extracted from text: \\\"On Friday:\\\"\",\"start\":\"2026-10-16T12:00:00+05:30\",\"end\":\"2026-10-16T13:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null},{\"title\":\"Study group ,\",\"description\":\"Extracted from text: \\\"study group from 5 to 6 PM,\\\"\",\"start\":\"2026-10-12T17:00:00+05:30\",\"end\":\"2026-10-12T18:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"17:00\",\"endTime\":\"18:00\"},{\"title\":\"Then dinner with friends .\",\"description\":\"Extracted from text: \\\"then dinner with friends from 8 to 10 PM.\\\"\",\"start\":\"2026-10-12T20:00:00+05:30\",\"end\":\"2026-10-12T22:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"20:00\",\"endTime\":\"22:00\"}]}",
+      "extra": {
+        "clauses": [
+          "On Friday:",
+          "study group from 5 to 6 PM,",
+          "then dinner with friends from 8 to 10 PM."
+        ],
+        "matches": [
+          {
+            "clause": "On Friday:",
+            "matchedText": "On Friday",
+            "hourCertain": false
+          },
+          {
+            "clause": "study group from 5 to 6 PM,",
+            "matchedText": "from 5 to 6 PM",
+            "hourCertain": true
+          },
+          {
+            "clause": "then dinner with friends from 8 to 10 PM.",
+            "matchedText": "from 8 to 10 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 3 event(s).",
+        "events": [
+          {
+            "title": ":",
+            "description": "Extracted from text: \"On Friday:\"",
+            "start": "2026-10-16T12:00:00+05:30",
+            "end": "2026-10-16T13:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          },
+          {
+            "title": "Study group ,",
+            "description": "Extracted from text: \"study group from 5 to 6 PM,\"",
+            "start": "2026-10-12T17:00:00+05:30",
+            "end": "2026-10-12T18:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "17:00",
+            "endTime": "18:00"
+          },
+          {
+            "title": "Then dinner with friends .",
+            "description": "Extracted from text: \"then dinner with friends from 8 to 10 PM.\"",
+            "start": "2026-10-12T20:00:00+05:30",
+            "end": "2026-10-12T22:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "20:00",
+            "endTime": "22:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "M4",
+      "category": "Multi-event",
+      "run": 1,
+      "input": "Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.",
+      "prompt": {
+        "input": "Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.330Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 3 event(s).\",\"events\":[{\"title\":\"Haircut  and movie night the same day from 7 to 9:30 PM.\",\"description\":\"Extracted from text: \\\"Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.\\\"\",\"start\":\"2026-10-17T16:00:00+05:30\",\"end\":\"2026-10-17T17:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"16:00\",\"endTime\":\"17:00\"},{\"title\":\"Haircut on Saturday from 4 to 5 PM and movie  the same day from 7 to 9:30 PM.\",\"description\":\"Extracted from text: \\\"Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.\\\"\",\"start\":\"2026-10-12T20:00:00+05:30\",\"end\":\"2026-10-12T21:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null},{\"title\":\"Haircut on Saturday from 4 to 5 PM and movie night the same day .\",\"description\":\"Extracted from text: \\\"Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.\\\"\",\"start\":\"2026-10-12T19:00:00+05:30\",\"end\":\"2026-10-12T21:30:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"19:00\",\"endTime\":\"21:30\"}]}",
+      "extra": {
+        "clauses": [
+          "Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.",
+            "matchedText": "on Saturday from 4 to 5 PM",
+            "hourCertain": true
+          },
+          {
+            "clause": "Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.",
+            "matchedText": "night",
+            "hourCertain": false
+          },
+          {
+            "clause": "Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.",
+            "matchedText": "from 7 to 9:30 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 3 event(s).",
+        "events": [
+          {
+            "title": "Haircut  and movie night the same day from 7 to 9:30 PM.",
+            "description": "Extracted from text: \"Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.\"",
+            "start": "2026-10-17T16:00:00+05:30",
+            "end": "2026-10-17T17:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "16:00",
+            "endTime": "17:00"
+          },
+          {
+            "title": "Haircut on Saturday from 4 to 5 PM and movie  the same day from 7 to 9:30 PM.",
+            "description": "Extracted from text: \"Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.\"",
+            "start": "2026-10-12T20:00:00+05:30",
+            "end": "2026-10-12T21:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          },
+          {
+            "title": "Haircut on Saturday from 4 to 5 PM and movie night the same day .",
+            "description": "Extracted from text: \"Haircut on Saturday from 4 to 5 PM and movie night the same day from 7 to 9:30 PM.\"",
+            "start": "2026-10-12T19:00:00+05:30",
+            "end": "2026-10-12T21:30:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "19:00",
+            "endTime": "21:30"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "M5",
+      "category": "Multi-event",
+      "run": 1,
+      "input": "Coding practice on Monday October 19 from 2 to 3:30 PM, and OS revision on Tuesday October 20 from 5 to 7 PM.",
+      "prompt": {
+        "input": "Coding practice on Monday October 19 from 2 to 3:30 PM, and OS revision on Tuesday October 20 from 5 to 7 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.330Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 2 event(s).\",\"events\":[{\"title\":\"Coding practice ,\",\"description\":\"Extracted from text: \\\"Coding practice on Monday October 19 from 2 to 3:30 PM,\\\"\",\"start\":\"2026-10-19T14:00:00+05:30\",\"end\":\"2026-10-19T15:30:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"14:00\",\"endTime\":\"15:30\"},{\"title\":\"OS revision .\",\"description\":\"Extracted from text: \\\"and OS revision on Tuesday October 20 from 5 to 7 PM.\\\"\",\"start\":\"2026-10-20T17:00:00+05:30\",\"end\":\"2026-10-20T19:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"17:00\",\"endTime\":\"19:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Coding practice on Monday October 19 from 2 to 3:30 PM,",
+          "and OS revision on Tuesday October 20 from 5 to 7 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Coding practice on Monday October 19 from 2 to 3:30 PM,",
+            "matchedText": "on Monday October 19 from 2 to 3:30 PM",
+            "hourCertain": true
+          },
+          {
+            "clause": "and OS revision on Tuesday October 20 from 5 to 7 PM.",
+            "matchedText": "on Tuesday October 20 from 5 to 7 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 2 event(s).",
+        "events": [
+          {
+            "title": "Coding practice ,",
+            "description": "Extracted from text: \"Coding practice on Monday October 19 from 2 to 3:30 PM,\"",
+            "start": "2026-10-19T14:00:00+05:30",
+            "end": "2026-10-19T15:30:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "14:00",
+            "endTime": "15:30"
+          },
+          {
+            "title": "OS revision .",
+            "description": "Extracted from text: \"and OS revision on Tuesday October 20 from 5 to 7 PM.\"",
+            "start": "2026-10-20T17:00:00+05:30",
+            "end": "2026-10-20T19:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "17:00",
+            "endTime": "19:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 2
+    },
+    {
+      "id": "C1",
+      "category": "Recurring",
+      "run": 1,
+      "input": "Gym every Monday, Wednesday and Friday from 7 to 8 AM.",
+      "prompt": {
+        "input": "Gym every Monday, Wednesday and Friday from 7 to 8 AM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.333Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 3 event(s).\",\"events\":[{\"title\":\"Gym every  Wednesday and Friday from 7 to 8 AM.\",\"description\":\"Extracted from text: \\\"Gym every Monday, Wednesday and Friday from 7 to 8 AM.\\\"\",\"start\":\"2026-10-12T12:00:00+05:30\",\"end\":\"2026-10-12T13:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null},{\"title\":\"Gym every Monday,  and Friday from 7 to 8 AM.\",\"description\":\"Extracted from text: \\\"Gym every Monday, Wednesday and Friday from 7 to 8 AM.\\\"\",\"start\":\"2026-10-14T12:00:00+05:30\",\"end\":\"2026-10-14T13:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null},{\"title\":\"Gym every Monday, Wednesday and .\",\"description\":\"Extracted from text: \\\"Gym every Monday, Wednesday and Friday from 7 to 8 AM.\\\"\",\"start\":\"2026-10-16T07:00:00+05:30\",\"end\":\"2026-10-16T08:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"07:00\",\"endTime\":\"08:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Gym every Monday, Wednesday and Friday from 7 to 8 AM."
+        ],
+        "matches": [
+          {
+            "clause": "Gym every Monday, Wednesday and Friday from 7 to 8 AM.",
+            "matchedText": "Monday,",
+            "hourCertain": false
+          },
+          {
+            "clause": "Gym every Monday, Wednesday and Friday from 7 to 8 AM.",
+            "matchedText": "Wednesday",
+            "hourCertain": false
+          },
+          {
+            "clause": "Gym every Monday, Wednesday and Friday from 7 to 8 AM.",
+            "matchedText": "Friday from 7 to 8 AM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 3 event(s).",
+        "events": [
+          {
+            "title": "Gym every  Wednesday and Friday from 7 to 8 AM.",
+            "description": "Extracted from text: \"Gym every Monday, Wednesday and Friday from 7 to 8 AM.\"",
+            "start": "2026-10-12T12:00:00+05:30",
+            "end": "2026-10-12T13:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          },
+          {
+            "title": "Gym every Monday,  and Friday from 7 to 8 AM.",
+            "description": "Extracted from text: \"Gym every Monday, Wednesday and Friday from 7 to 8 AM.\"",
+            "start": "2026-10-14T12:00:00+05:30",
+            "end": "2026-10-14T13:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          },
+          {
+            "title": "Gym every Monday, Wednesday and .",
+            "description": "Extracted from text: \"Gym every Monday, Wednesday and Friday from 7 to 8 AM.\"",
+            "start": "2026-10-16T07:00:00+05:30",
+            "end": "2026-10-16T08:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "07:00",
+            "endTime": "08:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "C2",
+      "category": "Recurring",
+      "run": 1,
+      "input": "Evening walk every day from 8:30 to 9 PM.",
+      "prompt": {
+        "input": "Evening walk every day from 8:30 to 9 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.334Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 2 event(s).\",\"events\":[{\"title\":\"Walk every day from 8:30 to 9 PM.\",\"description\":\"Extracted from text: \\\"Evening walk every day from 8:30 to 9 PM.\\\"\",\"start\":\"2026-10-12T20:00:00+05:30\",\"end\":\"2026-10-12T21:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null},{\"title\":\"Evening walk every day .\",\"description\":\"Extracted from text: \\\"Evening walk every day from 8:30 to 9 PM.\\\"\",\"start\":\"2026-10-12T20:30:00+05:30\",\"end\":\"2026-10-12T21:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"20:30\",\"endTime\":\"21:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Evening walk every day from 8:30 to 9 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Evening walk every day from 8:30 to 9 PM.",
+            "matchedText": "Evening",
+            "hourCertain": false
+          },
+          {
+            "clause": "Evening walk every day from 8:30 to 9 PM.",
+            "matchedText": "from 8:30 to 9 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 2 event(s).",
+        "events": [
+          {
+            "title": "Walk every day from 8:30 to 9 PM.",
+            "description": "Extracted from text: \"Evening walk every day from 8:30 to 9 PM.\"",
+            "start": "2026-10-12T20:00:00+05:30",
+            "end": "2026-10-12T21:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          },
+          {
+            "title": "Evening walk every day .",
+            "description": "Extracted from text: \"Evening walk every day from 8:30 to 9 PM.\"",
+            "start": "2026-10-12T20:30:00+05:30",
+            "end": "2026-10-12T21:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "20:30",
+            "endTime": "21:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 0
+    },
+    {
+      "id": "C3",
+      "category": "Recurring",
+      "run": 1,
+      "input": "AI lab every Tuesday and Thursday from 2 to 4 PM.",
+      "prompt": {
+        "input": "AI lab every Tuesday and Thursday from 2 to 4 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.334Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 2 event(s).\",\"events\":[{\"title\":\"AI lab every  and Thursday from 2 to 4 PM.\",\"description\":\"Extracted from text: \\\"AI lab every Tuesday and Thursday from 2 to 4 PM.\\\"\",\"start\":\"2026-10-13T12:00:00+05:30\",\"end\":\"2026-10-13T13:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null},{\"title\":\"AI lab every Tuesday and .\",\"description\":\"Extracted from text: \\\"AI lab every Tuesday and Thursday from 2 to 4 PM.\\\"\",\"start\":\"2026-10-15T14:00:00+05:30\",\"end\":\"2026-10-15T16:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"14:00\",\"endTime\":\"16:00\"}]}",
+      "extra": {
+        "clauses": [
+          "AI lab every Tuesday and Thursday from 2 to 4 PM."
+        ],
+        "matches": [
+          {
+            "clause": "AI lab every Tuesday and Thursday from 2 to 4 PM.",
+            "matchedText": "Tuesday",
+            "hourCertain": false
+          },
+          {
+            "clause": "AI lab every Tuesday and Thursday from 2 to 4 PM.",
+            "matchedText": "Thursday from 2 to 4 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 2 event(s).",
+        "events": [
+          {
+            "title": "AI lab every  and Thursday from 2 to 4 PM.",
+            "description": "Extracted from text: \"AI lab every Tuesday and Thursday from 2 to 4 PM.\"",
+            "start": "2026-10-13T12:00:00+05:30",
+            "end": "2026-10-13T13:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          },
+          {
+            "title": "AI lab every Tuesday and .",
+            "description": "Extracted from text: \"AI lab every Tuesday and Thursday from 2 to 4 PM.\"",
+            "start": "2026-10-15T14:00:00+05:30",
+            "end": "2026-10-15T16:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "14:00",
+            "endTime": "16:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 1
+    },
+    {
+      "id": "C4",
+      "category": "Recurring",
+      "run": 1,
+      "input": "Weekly team meeting every Wednesday from 3 PM to 4 PM.",
+      "prompt": {
+        "input": "Weekly team meeting every Wednesday from 3 PM to 4 PM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.335Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 1 event(s).\",\"events\":[{\"title\":\"Weekly team meeting every .\",\"description\":\"Extracted from text: \\\"Weekly team meeting every Wednesday from 3 PM to 4 PM.\\\"\",\"start\":\"2026-10-14T15:00:00+05:30\",\"end\":\"2026-10-14T16:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"15:00\",\"endTime\":\"16:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Weekly team meeting every Wednesday from 3 PM to 4 PM."
+        ],
+        "matches": [
+          {
+            "clause": "Weekly team meeting every Wednesday from 3 PM to 4 PM.",
+            "matchedText": "Wednesday from 3 PM to 4 PM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 1 event(s).",
+        "events": [
+          {
+            "title": "Weekly team meeting every .",
+            "description": "Extracted from text: \"Weekly team meeting every Wednesday from 3 PM to 4 PM.\"",
+            "start": "2026-10-14T15:00:00+05:30",
+            "end": "2026-10-14T16:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "15:00",
+            "endTime": "16:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 0
+    },
+    {
+      "id": "C5",
+      "category": "Recurring",
+      "run": 1,
+      "input": "Morning study on weekdays from 7 to 8 AM.",
+      "prompt": {
+        "input": "Morning study on weekdays from 7 to 8 AM.",
+        "reference": {
+          "instant": "2026-10-12T08:00:00+05:30",
+          "timezone": 330
+        },
+        "options": {
+          "forwardDate": true
+        }
+      },
+      "timestamp": "2026-12-01T03:06:10.336Z",
+      "callOk": true,
+      "rawOutput": "{\"message\":\"Extracted 2 event(s).\",\"events\":[{\"title\":\"Study on weekdays from 7 to 8 AM.\",\"description\":\"Extracted from text: \\\"Morning study on weekdays from 7 to 8 AM.\\\"\",\"start\":\"2026-10-13T06:00:00+05:30\",\"end\":\"2026-10-13T07:00:00+05:30\",\"allDay\":true,\"daysOfWeek\":null,\"startTime\":null,\"endTime\":null},{\"title\":\"Morning study on weekdays .\",\"description\":\"Extracted from text: \\\"Morning study on weekdays from 7 to 8 AM.\\\"\",\"start\":\"2026-10-13T07:00:00+05:30\",\"end\":\"2026-10-13T08:00:00+05:30\",\"allDay\":false,\"daysOfWeek\":null,\"startTime\":\"07:00\",\"endTime\":\"08:00\"}]}",
+      "extra": {
+        "clauses": [
+          "Morning study on weekdays from 7 to 8 AM."
+        ],
+        "matches": [
+          {
+            "clause": "Morning study on weekdays from 7 to 8 AM.",
+            "matchedText": "Morning",
+            "hourCertain": false
+          },
+          {
+            "clause": "Morning study on weekdays from 7 to 8 AM.",
+            "matchedText": "from 7 to 8 AM",
+            "hourCertain": true
+          }
+        ]
+      },
+      "error": "",
+      "parsedOutput": {
+        "message": "Extracted 2 event(s).",
+        "events": [
+          {
+            "title": "Study on weekdays from 7 to 8 AM.",
+            "description": "Extracted from text: \"Morning study on weekdays from 7 to 8 AM.\"",
+            "start": "2026-10-13T06:00:00+05:30",
+            "end": "2026-10-13T07:00:00+05:30",
+            "allDay": true,
+            "daysOfWeek": null,
+            "startTime": null,
+            "endTime": null
+          },
+          {
+            "title": "Morning study on weekdays .",
+            "description": "Extracted from text: \"Morning study on weekdays from 7 to 8 AM.\"",
+            "start": "2026-10-13T07:00:00+05:30",
+            "end": "2026-10-13T08:00:00+05:30",
+            "allDay": false,
+            "daysOfWeek": null,
+            "startTime": "07:00",
+            "endTime": "08:00"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "schemaOk": true,
+      "parseError": "",
+      "attempts": 1,
+      "latencyMs": 0
+    }
+  ]
+}
